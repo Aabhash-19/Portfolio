@@ -2,12 +2,18 @@
 
 A responsive web application showcasing AI projects, computer vision tools, full-stack applications, and technical certifications. Built with React 18, TypeScript, Vite, and a custom CSS design system supporting dark and light themes.
 
+## Live Deployment
+
+- Live Website: https://aabhash-19.vercel.app
+- Source Code Repository: https://github.com/Aabhash-19/Portfolio
+
 ## Overview
 
 This portfolio highlights technical accomplishments, featured open-source repositories, academic background at Vellore Institute of Technology (VIT Bhopal), and verified professional certifications.
 
 ## Key Features
 
+- Live Demo: Deployed on Vercel at https://aabhash-19.vercel.app with automatic production builds and global edge CDN delivery.
 - Dual Theme System: Light mode and dark mode with automatic OS preference detection and smooth color transitions.
 - Ambient Canvas Animation: Particle network background overlay rendered using HTML5 Canvas.
 - Hero Terminal Preview: Interactive code window displaying profile initializations and RAG/Vision engine states.
@@ -17,11 +23,11 @@ This portfolio highlights technical accomplishments, featured open-source reposi
 
 ## Featured Projects
 
-1. NamiVerse: AI-powered Grand Line anime navigator featuring Log Pose AI companion, PgVector similarity search, and weather reports.
-2. SmilePet: Gamified virtual pet application powered by real-time webcam facial landmark detection via MediaPipe Face Mesh.
-3. PaperPilot-AI: Industrial AI copilot that predicts paper quality deviations during grade changes and recommends safe setpoint adjustments.
-4. BookLens: AI book discovery web app using Google Gemini Vision to scan book covers and retrieve metadata and recommendations.
-5. Plantix AI: Deep learning plant disease diagnostic engine powered by Gemini Vision API and CNN models.
+1. NamiVerse: AI-powered Grand Line anime navigator featuring Log Pose AI companion, PgVector similarity search, and weather reports. Live: https://nami-verse.vercel.app
+2. SmilePet: Gamified virtual pet application powered by real-time webcam facial landmark detection via MediaPipe Face Mesh. Live: https://smile-pet.vercel.app
+3. PaperPilot-AI: Industrial AI copilot that predicts paper quality deviations during grade changes and recommends safe setpoint adjustments. Live: https://paper-pilot-ai-blush.vercel.app
+4. BookLens: AI book discovery web app using Google Gemini Vision to scan book covers and retrieve metadata and recommendations. Live: https://book-lens-tawny.vercel.app
+5. Plantix AI: Deep learning plant disease diagnostic engine powered by Gemini Vision API and CNN models. Live: https://plantix.streamlit.app
 6. DivyaDrishti: AI assistive vision system aiding visually impaired users with real-time YOLOv8 object detection, Indian Rupee (INR) currency recognition, and text-to-speech audio feedback.
 7. MobileNetV4 Apple Silicon GPU Optimization: PyTorch implementation and benchmarking of baseline and modified MobileNetV4 architectures on Apple Silicon (MPS GPU).
 8. Fake News Classification: Misinformation detection pipeline using TF-IDF feature extraction and supervised machine learning classifiers.
@@ -39,7 +45,7 @@ This portfolio highlights technical accomplishments, featured open-source reposi
 - Build Tool: Vite
 - Styling: Custom Vanilla CSS Design System with CSS Custom Properties and Glassmorphism
 - Icons: Lucide React & Custom SVG Components
-- Deployment Target: Vercel / Netlify / GitHub Pages
+- Hosting & Deployment: Vercel (https://aabhash-19.vercel.app)
 
 ## Getting Started
 
