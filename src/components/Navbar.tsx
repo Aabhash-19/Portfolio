@@ -15,7 +15,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, toggleTheme }) => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
 
-      const sections = ['hero', 'about', 'projects', 'skills', 'certifications', 'contact'];
+      const sections = ['hero', 'about', 'projects', 'skills', 'certifications', 'resume', 'contact'];
       const scrollPos = window.scrollY + 200;
 
       for (const section of sections) {
@@ -40,6 +40,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, toggleTheme }) => {
     { name: 'Projects', href: '#projects', id: 'projects' },
     { name: 'Skills', href: '#skills', id: 'skills' },
     { name: 'Certifications', href: '#certifications', id: 'certifications' },
+    { name: 'Resume', href: '#resume', id: 'resume' },
     { name: 'Contact', href: '#contact', id: 'contact' }
   ];
 
