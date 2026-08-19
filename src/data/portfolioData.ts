@@ -3,7 +3,7 @@ export interface Project {
   title: string;
   tagline: string;
   description: string;
-  category: 'AI / ML' | 'Full-Stack' | 'Computer Vision';
+  category: 'AI / ML' | 'Full-Stack' | 'Computer Vision' | Array<'AI / ML' | 'Full-Stack' | 'Computer Vision'>;
   technologies: string[];
   githubUrl: string;
   liveUrl?: string;
@@ -94,7 +94,7 @@ export const PORTFOLIO_DATA = {
       title: 'NamiVerse',
       tagline: 'AI-Powered Grand Line Anime Navigator',
       description: 'An interactive AI-powered anime navigator featuring Log Pose AI companion, PgVector similarity search for semantic anime retrieval, and weekly broadcast weather reports.',
-      category: 'AI / ML',
+      category: ['AI / ML', 'Full-Stack'],
       technologies: ['TypeScript', 'Next.js', 'OpenAI / Gemini', 'PgVector', 'PostgreSQL', 'Vercel'],
       githubUrl: 'https://github.com/Aabhash-19/NamiVerse',
       liveUrl: 'https://nami-verse.vercel.app',
@@ -111,7 +111,7 @@ export const PORTFOLIO_DATA = {
       title: 'SmilePet',
       tagline: 'Gamified Virtual Pet Powered by Real Smiles',
       description: 'A webcam-based wellness web application where users practice positive habits by smiling into their webcam. Uses real-time facial landmark detection to earn coins and nurture a digital pet.',
-      category: 'Computer Vision',
+      category: ['AI / ML', 'Computer Vision', 'Full-Stack'],
       technologies: ['TypeScript', 'Next.js', 'MediaPipe Face Mesh', 'Prisma', 'Supabase'],
       githubUrl: 'https://github.com/Aabhash-19/SmilePet',
       liveUrl: 'https://smile-pet.vercel.app',
@@ -128,7 +128,7 @@ export const PORTFOLIO_DATA = {
       title: 'PaperPilot-AI',
       tagline: 'Industrial AI Quality Deviation Copilot',
       description: 'Industrial AI copilot that predicts paper quality deviations during grade changes in manufacturing, explains root causes, and recommends safe setpoint adjustments to minimize waste.',
-      category: 'AI / ML',
+      category: ['AI / ML', 'Full-Stack'],
       technologies: ['Python', 'Streamlit', 'Scikit-Learn', 'PyTorch', 'Vercel'],
       githubUrl: 'https://github.com/Aabhash-19/PaperPilot-AI',
       liveUrl: 'https://paper-pilot-ai-blush.vercel.app',
@@ -145,7 +145,7 @@ export const PORTFOLIO_DATA = {
       title: 'BookLens',
       tagline: 'AI Cover Scanning & Book Discovery App',
       description: 'AI-driven book discovery web application allowing users to upload or scan book cover images to instantly retrieve detailed metadata, AI reading recommendations, and personal tracking.',
-      category: 'AI / ML',
+      category: ['AI / ML', 'Full-Stack'],
       technologies: ['Python', 'Google Gemini Vision', 'Flask / FastAPI', 'Tailwind', 'Vercel'],
       githubUrl: 'https://github.com/Aabhash-19/BookLens',
       liveUrl: 'https://book-lens-tawny.vercel.app',

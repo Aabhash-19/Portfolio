@@ -10,7 +10,11 @@ export const ProjectsSection: React.FC = () => {
 
   const filteredProjects = filter === 'All'
     ? PORTFOLIO_DATA.projects
-    : PORTFOLIO_DATA.projects.filter(p => p.category === filter);
+    : PORTFOLIO_DATA.projects.filter(p =>
+        Array.isArray(p.category)
+          ? (p.category as string[]).includes(filter)
+          : p.category === filter
+      );
 
   return (
     <section id="projects" className="section-padding" style={{ position: 'relative' }}>
@@ -54,38 +58,47 @@ export const ProjectsSection: React.FC = () => {
         </div>
 
         {/* Projects Cards Grid */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '2.5rem' }} className="projects-grid">
-          {filteredProjects.map((project: Project) => (
-            <div
-              key={project.id}
-              className="glass-panel"
-              style={{
-                padding: '2.25rem',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between',
-                position: 'relative',
-                overflow: 'hidden'
-              }}
-            >
-              {/* Top Card Header */}
-              <div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
-                  <div>
-                    {project.badgeText && (
-                      <span className="badge badge-glow" style={{ marginBottom: '0.6rem', fontSize: '0.75rem' }}>
-                        {project.badgeText}
-                      </span>
-                    )}
-                    <h3 style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--text-primary)', lineHeight: 1.2 }}>
-                      {project.title}
-                    </h3>
-                  </div>
+        {filteredProjects.length === 0 ? (
+          <div style={{ textAlign: 'center', padding: '4rem 1rem', color: 'var(--text-secondary)' }}>
+            <p style={{ fontSize: '1.1rem' }}>No projects found in this category.</p>
+          </div>
+        ) : (
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '2.5rem' }} className="projects-grid">
+            {filteredProjects.map((project: Project) => (
+              <div
+                key={project.id}
+                className="glass-panel"
+                style={{
+                  padding: '2.25rem',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between',
+                  position: 'relative',
+                  overflow: 'hidden'
+                }}
+              >
+                {/* Top Card Header */}
+                <div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
+                    <div>
+                      {project.badgeText && (
+                        <span className="badge badge-glow" style={{ marginBottom: '0.6rem', fontSize: '0.75rem' }}>
+                          {project.badgeText}
+                        </span>
+                      )}
+                      <h3 style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--text-primary)', lineHeight: 1.2 }}>
+                        {project.title}
+                      </h3>
+                    </div>
 
-                  <span className="badge badge-indigo" style={{ fontSize: '0.75rem' }}>
-                    {project.category}
-                  </span>
-                </div>
+                    <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap', justifyContent: 'flex-end', maxWidth: '50%' }}>
+                      {(Array.isArray(project.category) ? project.category : [project.category]).map((cat, idx) => (
+                        <span key={idx} className="badge badge-indigo" style={{ fontSize: '0.75rem' }}>
+                          {cat}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
 
                 <p style={{ color: 'var(--accent-cyan)', fontWeight: 600, fontSize: '0.95rem', marginBottom: '1rem' }}>
                   {project.tagline}
@@ -164,6 +177,7 @@ export const ProjectsSection: React.FC = () => {
             </div>
           ))}
         </div>
+        )}
 
       </div>
 
