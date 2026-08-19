@@ -111,7 +111,7 @@ export const PORTFOLIO_DATA = {
       title: 'SmilePet',
       tagline: 'Gamified Virtual Pet Powered by Real Smiles',
       description: 'A webcam-based wellness web application where users practice positive habits by smiling into their webcam. Uses real-time facial landmark detection to earn coins and nurture a digital pet.',
-      category: ['AI / ML', 'Computer Vision', 'Full-Stack'],
+      category: ['Computer Vision', 'Full-Stack'],
       technologies: ['TypeScript', 'Next.js', 'MediaPipe Face Mesh', 'Prisma', 'Supabase'],
       githubUrl: 'https://github.com/Aabhash-19/SmilePet',
       liveUrl: 'https://smile-pet.vercel.app',
