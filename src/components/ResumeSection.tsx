@@ -55,7 +55,7 @@ export const ResumeSection: React.FC = () => {
                 Aabhash Rahut — Resume.pdf
               </h3>
               <p style={{ color: 'var(--accent-cyan)', fontWeight: 600, fontSize: '0.98rem' }}>
-                AI/ML Engineer & Full-Stack Developer • VIT Bhopal (GPA 8.21)
+                AI/ML Engineer & Full-Stack Developer • VIT Bhopal (GPA 8.28)
               </p>
             </div>
 
@@ -102,7 +102,7 @@ export const ResumeSection: React.FC = () => {
                 B.Tech in Computer Science & Engineering (AI/ML)
               </p>
               <p style={{ color: 'var(--text-muted)', fontSize: '0.84rem' }}>
-                Sept 2023 – Jan 2027 • <strong style={{ color: '#10b981' }}>GPA: 8.21</strong>
+                Sept 2023 – Jan 2027 • <strong style={{ color: '#10b981' }}>GPA: 8.28</strong>
               </p>
             </div>
 
