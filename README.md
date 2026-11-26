@@ -23,13 +23,13 @@ This portfolio highlights technical accomplishments, featured open-source reposi
 
 ## Featured Projects
 
-1. NamiVerse: AI-powered Grand Line anime navigator featuring Log Pose AI companion, PgVector similarity search, and weather reports. Live: https://nami-verse.vercel.app
-2. SmilePet: Gamified virtual pet application powered by real-time webcam facial landmark detection via MediaPipe Face Mesh. Live: https://smile-pet.vercel.app
-3. PaperPilot-AI: Industrial AI copilot that predicts paper quality deviations during grade changes and recommends safe setpoint adjustments. Live: https://paper-pilot-ai-blush.vercel.app
-4. BookLens: AI book discovery web app using Google Gemini Vision to scan book covers and retrieve metadata and recommendations. Live: https://book-lens-tawny.vercel.app
-5. Plantix AI: Deep learning plant disease diagnostic engine powered by Gemini Vision API and CNN models. Live: https://plantix.streamlit.app
-6. DivyaDrishti: AI assistive vision system aiding visually impaired users with real-time YOLOv8 object detection, Indian Rupee (INR) currency recognition, and text-to-speech audio feedback.
-7. MobileNetV4 Apple Silicon GPU Optimization: PyTorch implementation and benchmarking of baseline and modified MobileNetV4 architectures on Apple Silicon (MPS GPU).
+1. Veridra: Multi-agent AI editorial platform transforming topics into source-grounded, fact-checked social media content using LangGraph, FastAPI, React, and PostgreSQL. Live: https://veridra-web.onrender.com
+2. NamiVerse: AI-powered Grand Line anime navigator featuring Log Pose AI companion, PgVector similarity search, and weather reports. Live: https://nami-verse.vercel.app
+3. SmilePet: Gamified virtual pet application powered by real-time webcam facial landmark detection via MediaPipe Face Mesh. Live: https://smile-pet.vercel.app
+4. PaperPilot-AI: Industrial AI copilot that predicts paper quality deviations during grade changes and recommends safe setpoint adjustments. Live: https://paper-pilot-ai-blush.vercel.app
+5. BookLens: AI book discovery web app using Google Gemini Vision to scan book covers and retrieve metadata and recommendations. Live: https://book-lens-tawny.vercel.app
+6. Plantix AI: Deep learning plant disease diagnostic engine powered by Gemini Vision API and CNN models. Live: https://plantix.streamlit.app
+7. DivyaDrishti: AI assistive vision system aiding visually impaired users with real-time YOLOv8 object detection, Indian Rupee (INR) currency recognition, and text-to-speech audio feedback.
 8. Fake News Classification: Misinformation detection pipeline using TF-IDF feature extraction and supervised machine learning classifiers.
 
 ## Verified Certifications

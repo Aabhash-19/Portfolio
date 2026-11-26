@@ -90,6 +90,23 @@ export const PORTFOLIO_DATA = {
 
   projects: [
     {
+      id: 'veridra',
+      title: 'Veridra',
+      tagline: 'Multi-Agent AI Editorial Platform',
+      description: 'A full-stack multi-agent AI editorial platform that transforms topics into source-grounded, fact-checked social media content for LinkedIn, X, and Instagram using LangGraph and Tavily Search.',
+      category: ['AI / ML', 'Full-Stack'],
+      technologies: ['React', 'TypeScript', 'FastAPI', 'Python', 'LangGraph', 'PostgreSQL', 'Tavily'],
+      githubUrl: 'https://github.com/Aabhash-19/Veridra',
+      liveUrl: 'https://veridra-web.onrender.com',
+      featured: true,
+      badgeText: 'Multi-Agent AI',
+      highlights: [
+        'Four specialized AI agents orchestrated with LangGraph & Tavily Search for live research and claim verification',
+        'Real-time workflow streaming via Server-Sent Events (SSE) and multi-provider LLM failover (OpenAI, Groq, Gemini)',
+        'Seven-dimension editorial rubric, claim-level source traceability, versioned content management, and one-click publishing'
+      ]
+    },
+    {
       id: 'namiverse',
       title: 'NamiVerse',
       tagline: 'AI-Powered Grand Line Anime Navigator',
@@ -188,22 +205,6 @@ export const PORTFOLIO_DATA = {
         'Real-time object detection and INR currency recognition powered by YOLOv8',
         'Smart model toggler for dynamic inference switching based on user query',
         'Real-time text-to-speech audio guidance engine using pyttsx3'
-      ]
-    },
-    {
-      id: 'mobilenetv4',
-      title: 'MobileNetV4 Apple Silicon GPU Optimization',
-      tagline: 'PyTorch Benchmarking on Metal Performance Shaders',
-      description: 'High-performance PyTorch implementation and benchmarking of baseline & modified MobileNetV4 architectures on CIFAR-10, tailored for Apple Silicon (MPS) hardware acceleration.',
-      category: 'AI / ML',
-      technologies: ['PyTorch', 'Apple MPS GPU', 'Python', 'Jupyter Notebook', 'Torchvision'],
-      githubUrl: 'https://github.com/Aabhash-19/MobileNetV4-AppleSilicon-Optimization',
-      featured: false,
-      badgeText: 'Hardware Acceleration',
-      highlights: [
-        'Optimized PyTorch execution graph targeting Apple M-series Metal GPU',
-        'Custom hyperparameter tuning yielding higher top-1 accuracy on CIFAR-10',
-        'Comprehensive memory usage and throughput benchmark reports'
       ]
     },
     {
